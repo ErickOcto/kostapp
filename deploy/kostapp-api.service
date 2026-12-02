@@ -1,0 +1,20 @@
+# systemd unit for a backend VM: /etc/systemd/system/kostapp-api.service
+[Unit]
+Description=KostApp REST API
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/kostapp/backend
+ExecStart=/usr/bin/node src/server.js
+Restart=always
+Environment=NODE_ENV=production
+Environment=PORT=3000
+# Same secret on EVERY backend VM, otherwise tokens from VM-1 fail on VM-2
+Environment=JWT_SECRET=change-me-to-a-long-random-string
+# Front-end origin, e.g. http://<frontend-public-ip>
+Environment=CORS_ORIGIN=*
+
+[Install]
+WantedBy=multi-user.target

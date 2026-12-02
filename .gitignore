@@ -1,0 +1,8 @@
+node_modules/
+dist/
+backend/uploads/*
+!backend/uploads/.gitkeep
+.env
+.DS_Store
+*.log
+!backend/uploads/sample-proof-budi.pdf

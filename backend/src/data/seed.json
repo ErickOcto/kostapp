@@ -1,0 +1,39 @@
+{
+  "owners": [
+    {
+      "id": 1,
+      "name": "Pak Hendra",
+      "email": "owner@kostapp.id",
+      "username": "owner",
+      "password_hash": "$2b$10$yF/NGworUiNXzpfCtD9g0OnVZvOkNT55hgC9596gHKkgaTtKreqTe"
+    }
+  ],
+  "rooms": [
+    { "id": 1, "room_number": "A-101", "type": "Single", "price": 1000000, "status": "occupied" },
+    { "id": 2, "room_number": "A-102", "type": "Single", "price": 1000000, "status": "available" },
+    { "id": 3, "room_number": "A-103", "type": "Single + AC", "price": 1300000, "status": "occupied" },
+    { "id": 4, "room_number": "A-104", "type": "Double", "price": 1200000, "status": "occupied" },
+    { "id": 5, "room_number": "B-201", "type": "Single + AC", "price": 1100000, "status": "occupied" },
+    { "id": 6, "room_number": "B-202", "type": "Double", "price": 1500000, "status": "available" },
+    { "id": 7, "room_number": "B-203", "type": "Single", "price": 1000000, "status": "occupied" },
+    { "id": 8, "room_number": "B-204", "type": "Single", "price": 1000000, "status": "available" }
+  ],
+  "tenants": [
+    { "id": 1, "name": "Andi Pratama", "email": "andi@email.com", "username": "andi", "phone": "081234567890", "room_id": 1, "move_in_date": "2026-08-01", "status": "active", "password_hash": "$2b$10$UCoKwt.X6ZO51uJeHN.6vusgSrILuO3dyew4d6/Lt1C3DY4SAAEzq" },
+    { "id": 2, "name": "Rina Wijaya", "email": "rina@email.com", "username": "rina", "phone": "081298765432", "room_id": 3, "move_in_date": "2026-07-15", "status": "active", "password_hash": "$2b$10$BnooLj/ZHyFEMLFGT99LqelOpP6exzzDcPvX4I3LLeeIxYGPZa7/C" },
+    { "id": 3, "name": "Siti Rahma", "email": "siti@email.com", "username": "siti", "phone": "081345678901", "room_id": 4, "move_in_date": "2026-09-01", "status": "active", "password_hash": "$2b$10$FaD3arPhscWWxVJD1GyP.u96qO5XyNAS5ik/jbshqCYd1QimkoA8e" },
+    { "id": 4, "name": "Budi Santoso", "email": "budi@email.com", "username": "budi", "phone": "081355566677", "room_id": 5, "move_in_date": "2026-06-10", "status": "active", "password_hash": "$2b$10$a6LPovior5OWmo/.vWeGA.KWemSYZLzFMZMs7/5ENCT8yb4EfCLyO" },
+    { "id": 5, "name": "Dewi Lestari", "email": "dewi@email.com", "username": "dewi", "phone": "081377788899", "room_id": 7, "move_in_date": "2026-10-01", "status": "active", "password_hash": "$2b$10$MoilOdxucaQQLdJgGmKPT.Dh5r8BTWk9d7uk206eLW1U3K944FZZK" },
+    { "id": 6, "name": "Fajar Nugroho", "email": "fajar@email.com", "username": "fajar", "phone": "081399900011", "room_id": null, "move_in_date": null, "status": "moved_out", "password_hash": "$2b$10$XZ0SCbE2ea56Da/iD3pqQuoOBaTq0iaGM2SKBK8VWMieWgjIohKeG" }
+  ],
+  "payments": [
+    { "id": 1, "tenant_id": 1, "room_id": 1, "amount": 1000000, "month": "2026-09", "due_date": "2026-09-05", "paid_date": "2026-09-04", "status": "paid", "proof_file": null },
+    { "id": 2, "tenant_id": 1, "room_id": 1, "amount": 1000000, "month": "2026-10", "due_date": "2026-10-05", "paid_date": "2026-10-03", "status": "paid", "proof_file": null },
+    { "id": 3, "tenant_id": 1, "room_id": 1, "amount": 1000000, "month": "2026-11", "due_date": "2026-11-05", "paid_date": "2026-11-03", "status": "paid", "proof_file": null },
+    { "id": 4, "tenant_id": 3, "room_id": 4, "amount": 1200000, "month": "2026-12", "due_date": "2026-12-05", "paid_date": "2026-12-01", "status": "paid", "proof_file": null },
+    { "id": 5, "tenant_id": 5, "room_id": 7, "amount": 1000000, "month": "2026-12", "due_date": "2026-12-05", "paid_date": "2026-12-01", "status": "paid", "proof_file": null },
+    { "id": 6, "tenant_id": 4, "room_id": 5, "amount": 1100000, "month": "2026-12", "due_date": "2026-12-05", "paid_date": null, "status": "waiting_review", "proof_file": "sample-proof-budi.pdf" },
+    { "id": 7, "tenant_id": 1, "room_id": 1, "amount": 1000000, "month": "2026-12", "due_date": "2026-12-05", "paid_date": null, "status": "unpaid", "proof_file": null },
+    { "id": 8, "tenant_id": 2, "room_id": 3, "amount": 1300000, "month": "2026-12", "due_date": "2026-12-05", "paid_date": null, "status": "unpaid", "proof_file": null }
+  ]
+}
