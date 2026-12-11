@@ -9,7 +9,7 @@ import RoomsPage from './pages/Rooms';
 import TenantsPage from './pages/Tenants';
 import PaymentsPage from './pages/Payments';
 import TenantHomePage from './pages/TenantHome';
-// Fonts are bundled with the build (no Google Fonts call), so the front-end VM works offline too.
+import MembersPage from './pages/Members';
 import '@fontsource/bricolage-grotesque/600.css';
 import '@fontsource/inter/400.css';
 import '@fontsource/inter/500.css';
@@ -33,6 +33,7 @@ function GuestOnly({ children }) {
 function App() {
   return (
     <Routes>
+      <Route path="/members" element={<MembersPage />} />
       <Route path="/login" element={<GuestOnly><LoginPage /></GuestOnly>} />
       <Route path="/register" element={<GuestOnly><RegisterPage /></GuestOnly>} />
       <Route path="/owner" element={<RequireRole role="owner"><OwnerLayout /></RequireRole>}>

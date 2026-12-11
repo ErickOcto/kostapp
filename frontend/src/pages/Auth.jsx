@@ -16,7 +16,7 @@ function AuthShell({ children }) {
       </section>
       <section className="auth__panel">
         <div className="auth__form">{children}</div>
-        <small className="auth__note">Sample dataset active</small>
+        <small className="auth__note">Sample dataset active · <Link to="/members">Meet the team</Link></small>
       </section>
     </div>
   );

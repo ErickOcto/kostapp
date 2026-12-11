@@ -252,3 +252,13 @@ input[type='file'] { font: 400 13px var(--font-body); padding: 8px; border: 1px 
   .topbar { padding: 0 12px; }
   .topbar__name { display: none; }
 }
+
+/* ---------- Members page (Assignment 12) ---------- */
+.members { min-height: 100%; background: var(--page); }
+.members__head { display: flex; justify-content: space-between; align-items: center; padding: 16px 32px; background: #fff; border-bottom: 1px solid var(--border); }
+.members__body { max-width: 960px; margin: 0 auto; padding: 40px 24px 64px; }
+.members__body > p { margin: 6px 0 28px; }
+.members__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
+.member-card { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; padding: 24px 16px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-card); }
+.member-card__photo { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; }
+.member-card__photo--initials { display: grid; place-items: center; background: var(--accent-muted); color: var(--accent-hover); font: 600 26px var(--font-display); }
