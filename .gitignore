@@ -3,6 +3,8 @@ dist/
 backend/uploads/*
 !backend/uploads/.gitkeep
 .env
+.env.*
+!.env.example
 .DS_Store
 *.log
 !backend/uploads/sample-proof-budi.pdf

@@ -1,3 +1,5 @@
+const config = require('./config');
+
 class HttpError extends Error {
   constructor(status, message, details) {
     super(message);
@@ -6,13 +8,11 @@ class HttpError extends Error {
   }
 }
 
-const TZ = process.env.APP_TZ || 'Asia/Jakarta';
-
 // Today's date as YYYY-MM-DD in the kost's time zone.
 // Set TODAY=2026-12-10 to pretend it is another day (handy for demoing overdue tenants).
 function today() {
-  if (process.env.TODAY) return process.env.TODAY;
-  return new Date().toLocaleDateString('en-CA', { timeZone: TZ });
+  if (config.todayOverride) return config.todayOverride;
+  return new Date().toLocaleDateString('en-CA', { timeZone: config.appTz });
 }
 
 function currentMonth() {

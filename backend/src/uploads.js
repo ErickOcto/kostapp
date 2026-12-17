@@ -3,9 +3,10 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const multer = require('multer');
+const config = require('./config');
 const { HttpError } = require('./utils');
 
-const UPLOAD_DIR = path.resolve(process.env.UPLOAD_DIR || path.join(__dirname, '..', 'uploads'));
+const UPLOAD_DIR = config.uploadDir;
 fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 
 const ALLOWED = {

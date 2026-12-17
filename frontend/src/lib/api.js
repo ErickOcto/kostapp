@@ -1,5 +1,7 @@
+import { config } from './config';
+
 // All communication with the backend goes over HTTP (REST + JSON) using fetch.
-const API_URL = (window.__KOSTAPP_CONFIG__?.API_URL || import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+const API_URL = config.apiUrl;
 const TOKEN_KEY = 'kostapp.token';
 const USER_KEY = 'kostapp.user';
 

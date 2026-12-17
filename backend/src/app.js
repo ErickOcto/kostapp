@@ -6,6 +6,7 @@ const fs = require('node:fs');
 const multer = require('multer');
 
 const { data } = require('./store');
+const config = require('./config');
 const { HttpError, toId } = require('./utils');
 const { authenticate, requireRole } = require('./middleware/auth');
 const { UPLOAD_DIR } = require('./uploads');
@@ -17,7 +18,7 @@ function createApp() {
 
   // The static frontend lives on another VM/origin, so the API must allow CORS.
   // CORS_ORIGIN=http://frontend-host  (comma-separated). Default: allow all (dev).
-  const raw = (process.env.CORS_ORIGIN || '*').trim();
+  const raw = config.corsOrigin;
   const origins = raw === '*' ? true : raw.split(',').map((s) => s.trim());
   app.use(cors({ origin: origins, exposedHeaders: ['X-Instance'] }));
   app.use(express.json({ limit: '100kb' }));

@@ -1,3 +1,5 @@
+import { config } from './config';
+
 const idr = new Intl.NumberFormat('id-ID');
 
 export const rupiah = (n) => `Rp ${idr.format(Number(n) || 0)}`;
@@ -17,7 +19,7 @@ export function monthLabel(month) {
 }
 
 export function thisMonth() {
-  return new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' }).slice(0, 7);
+  return new Date().toLocaleDateString('en-CA', { timeZone: config.appTz }).slice(0, 7);
 }
 
 export const STATUS = {
